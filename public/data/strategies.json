@@ -1,0 +1,230 @@
+[
+  {
+    "id": "trend-momentum",
+    "name": "Trend Momentum",
+    "description": "Cross-sectional momentum on liquid large-cap equities with volatility targeting.",
+    "thesis": "Persistent trends emerge when institutional flows and earnings revisions reinforce directional price action. The strategy captures medium-term continuation while controlling downside with adaptive exits and strict position-level risk.",
+    "metrics": {
+      "totalReturn": 48.2,
+      "winRate": 57.4,
+      "sharpe": 1.41,
+      "maxDrawdown": -12.3,
+      "profitFactor": 1.87
+    },
+    "bestSymbol": "NVDA",
+    "entryRules": [
+      "20-day breakout with close above prior resistance",
+      "Relative strength rank in top quartile",
+      "Volume at least 1.2x 30-day average"
+    ],
+    "exitRules": [
+      "Close below 10-day low",
+      "2 ATR trailing stop",
+      "Time stop at 40 trading sessions"
+    ],
+    "riskRules": [
+      "1.0% capital risk per position",
+      "Maximum 5 highly correlated holdings",
+      "Portfolio volatility cap at 14% annualized"
+    ],
+    "equityCurve": [
+      { "date": "Jan", "value": 100.0 },
+      { "date": "Feb", "value": 102.8 },
+      { "date": "Mar", "value": 104.2 },
+      { "date": "Apr", "value": 106.9 },
+      { "date": "May", "value": 109.5 },
+      { "date": "Jun", "value": 111.0 },
+      { "date": "Jul", "value": 113.7 },
+      { "date": "Aug", "value": 115.4 },
+      { "date": "Sep", "value": 117.3 },
+      { "date": "Oct", "value": 121.2 },
+      { "date": "Nov", "value": 124.9 },
+      { "date": "Dec", "value": 128.4 }
+    ],
+    "monthlyPnL": [
+      { "month": "Jan", "pnl": 1.4 },
+      { "month": "Feb", "pnl": 1.2 },
+      { "month": "Mar", "pnl": -0.8 },
+      { "month": "Apr", "pnl": 2.1 },
+      { "month": "May", "pnl": 1.5 },
+      { "month": "Jun", "pnl": 0.7 },
+      { "month": "Jul", "pnl": 1.6 },
+      { "month": "Aug", "pnl": 0.9 },
+      { "month": "Sep", "pnl": 1.0 },
+      { "month": "Oct", "pnl": 2.2 },
+      { "month": "Nov", "pnl": 1.8 },
+      { "month": "Dec", "pnl": 1.9 }
+    ]
+  },
+  {
+    "id": "mean-reversion",
+    "name": "Mean Reversion Alpha",
+    "description": "Short-horizon pullback framework on high-quality large caps after volatility shocks.",
+    "thesis": "Temporary dislocations often occur after sharp risk-off sessions, especially in fundamentally resilient names. The strategy enters statistically stretched moves and exits into normalization.",
+    "metrics": {
+      "totalReturn": 31.6,
+      "winRate": 62.1,
+      "sharpe": 1.26,
+      "maxDrawdown": -8.9,
+      "profitFactor": 1.59
+    },
+    "bestSymbol": "AAPL",
+    "entryRules": [
+      "2-day z-score below -2.0",
+      "Price within 5% of 200-day moving average",
+      "No major earnings event in next 3 sessions"
+    ],
+    "exitRules": [
+      "Reversion to 5-day moving average",
+      "Stop at 1.5 ATR below entry",
+      "Hard exit after 7 trading days"
+    ],
+    "riskRules": [
+      "0.75% capital risk per position",
+      "No more than 20% sector concentration",
+      "Skip entries during VIX above 35"
+    ],
+    "equityCurve": [
+      { "date": "Jan", "value": 100.0 },
+      { "date": "Feb", "value": 101.1 },
+      { "date": "Mar", "value": 102.6 },
+      { "date": "Apr", "value": 103.4 },
+      { "date": "May", "value": 104.8 },
+      { "date": "Jun", "value": 106.1 },
+      { "date": "Jul", "value": 106.9 },
+      { "date": "Aug", "value": 108.3 },
+      { "date": "Sep", "value": 109.8 },
+      { "date": "Oct", "value": 111.2 },
+      { "date": "Nov", "value": 113.0 },
+      { "date": "Dec", "value": 115.5 }
+    ],
+    "monthlyPnL": [
+      { "month": "Jan", "pnl": 0.9 },
+      { "month": "Feb", "pnl": 1.0 },
+      { "month": "Mar", "pnl": 1.2 },
+      { "month": "Apr", "pnl": 0.4 },
+      { "month": "May", "pnl": 1.3 },
+      { "month": "Jun", "pnl": 0.8 },
+      { "month": "Jul", "pnl": 0.3 },
+      { "month": "Aug", "pnl": 1.1 },
+      { "month": "Sep", "pnl": 1.2 },
+      { "month": "Oct", "pnl": 1.1 },
+      { "month": "Nov", "pnl": 1.4 },
+      { "month": "Dec", "pnl": 2.0 }
+    ]
+  },
+  {
+    "id": "earnings-breakout",
+    "name": "Earnings Breakout",
+    "description": "Post-earnings drift capture for positive surprise companies with elevated guidance.",
+    "thesis": "Earnings surprises with upward guidance revisions tend to drift over subsequent weeks as analyst targets and institutional positioning adjust. The framework captures this delayed repricing.",
+    "metrics": {
+      "totalReturn": 39.4,
+      "winRate": 54.8,
+      "sharpe": 1.33,
+      "maxDrawdown": -10.6,
+      "profitFactor": 1.72
+    },
+    "bestSymbol": "MSFT",
+    "entryRules": [
+      "EPS beat and revenue beat",
+      "Guidance raised or reaffirmed above consensus",
+      "Gap-up holds above first-hour range"
+    ],
+    "exitRules": [
+      "Break of 8-day exponential moving average",
+      "Partial at +6%, full at +10%",
+      "Close before next major macro event"
+    ],
+    "riskRules": [
+      "1.0% risk per event trade",
+      "Max 3 concurrent event positions",
+      "No trade when implied volatility crush exceeds threshold"
+    ],
+    "equityCurve": [
+      { "date": "Jan", "value": 100.0 },
+      { "date": "Feb", "value": 100.9 },
+      { "date": "Mar", "value": 103.0 },
+      { "date": "Apr", "value": 105.5 },
+      { "date": "May", "value": 107.4 },
+      { "date": "Jun", "value": 109.1 },
+      { "date": "Jul", "value": 112.0 },
+      { "date": "Aug", "value": 113.9 },
+      { "date": "Sep", "value": 115.0 },
+      { "date": "Oct", "value": 117.8 },
+      { "date": "Nov", "value": 119.4 },
+      { "date": "Dec", "value": 122.9 }
+    ],
+    "monthlyPnL": [
+      { "month": "Jan", "pnl": 0.5 },
+      { "month": "Feb", "pnl": 1.6 },
+      { "month": "Mar", "pnl": 2.0 },
+      { "month": "Apr", "pnl": 1.8 },
+      { "month": "May", "pnl": 1.2 },
+      { "month": "Jun", "pnl": 1.0 },
+      { "month": "Jul", "pnl": 2.3 },
+      { "month": "Aug", "pnl": 1.1 },
+      { "month": "Sep", "pnl": 0.7 },
+      { "month": "Oct", "pnl": 2.2 },
+      { "month": "Nov", "pnl": 0.9 },
+      { "month": "Dec", "pnl": 2.5 }
+    ]
+  },
+  {
+    "id": "macro-rotation",
+    "name": "Macro Rotation",
+    "description": "Sector and index-factor rotation model tied to rates, inflation, and liquidity regime shifts.",
+    "thesis": "Cross-asset macro signals can identify favorable sector tilts before consensus fully reprices risk. The model dynamically rotates exposure between cyclical and defensive factors.",
+    "metrics": {
+      "totalReturn": 28.7,
+      "winRate": 51.2,
+      "sharpe": 1.08,
+      "maxDrawdown": -11.1,
+      "profitFactor": 1.44
+    },
+    "bestSymbol": "XLF",
+    "entryRules": [
+      "Rates impulse confirms regime bias",
+      "PMI momentum aligned with sector leadership",
+      "Relative strength breakout vs benchmark"
+    ],
+    "exitRules": [
+      "Macro signal score falls below threshold",
+      "Relative strength trend break",
+      "Risk-off override on volatility spike"
+    ],
+    "riskRules": [
+      "0.9% risk per rotation leg",
+      "Gross exposure ceiling at 130%",
+      "Weekly rebalance with drawdown guardrail"
+    ],
+    "equityCurve": [
+      { "date": "Jan", "value": 100.0 },
+      { "date": "Feb", "value": 101.5 },
+      { "date": "Mar", "value": 102.3 },
+      { "date": "Apr", "value": 103.8 },
+      { "date": "May", "value": 104.0 },
+      { "date": "Jun", "value": 105.6 },
+      { "date": "Jul", "value": 107.1 },
+      { "date": "Aug", "value": 107.8 },
+      { "date": "Sep", "value": 108.6 },
+      { "date": "Oct", "value": 109.4 },
+      { "date": "Nov", "value": 110.3 },
+      { "date": "Dec", "value": 112.6 }
+    ],
+    "monthlyPnL": [
+      { "month": "Jan", "pnl": 0.8 },
+      { "month": "Feb", "pnl": 0.6 },
+      { "month": "Mar", "pnl": -0.2 },
+      { "month": "Apr", "pnl": 1.0 },
+      { "month": "May", "pnl": 0.1 },
+      { "month": "Jun", "pnl": 1.1 },
+      { "month": "Jul", "pnl": 1.0 },
+      { "month": "Aug", "pnl": 0.3 },
+      { "month": "Sep", "pnl": 0.5 },
+      { "month": "Oct", "pnl": 0.6 },
+      { "month": "Nov", "pnl": 0.7 },
+      { "month": "Dec", "pnl": 1.4 }
+    ]
+  }
+]

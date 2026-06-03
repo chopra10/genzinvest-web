@@ -1,0 +1,99 @@
+{
+  "benchmarkSeries": [
+    { "date": "Jan", "portfolio": 100.0, "benchmark": 100.0 },
+    { "date": "Feb", "portfolio": 102.1, "benchmark": 100.8 },
+    { "date": "Mar", "portfolio": 103.4, "benchmark": 101.2 },
+    { "date": "Apr", "portfolio": 105.0, "benchmark": 102.4 },
+    { "date": "May", "portfolio": 106.2, "benchmark": 103.1 },
+    { "date": "Jun", "portfolio": 107.4, "benchmark": 103.7 },
+    { "date": "Jul", "portfolio": 108.8, "benchmark": 104.6 },
+    { "date": "Aug", "portfolio": 109.1, "benchmark": 104.2 },
+    { "date": "Sep", "portfolio": 110.7, "benchmark": 105.0 },
+    { "date": "Oct", "portfolio": 112.0, "benchmark": 105.6 },
+    { "date": "Nov", "portfolio": 113.6, "benchmark": 106.3 },
+    { "date": "Dec", "portfolio": 115.1, "benchmark": 107.0 }
+  ],
+  "positions": [
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "basket": "Growth Compounders",
+      "thesis": "Durable cloud free-cash-flow engine and AI product monetization runway support long-duration earnings compounding.",
+      "weight": 12.0,
+      "entryPrice": 352.4,
+      "currentPrice": 389.3
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "basket": "Growth Compounders",
+      "thesis": "Category leadership in accelerated compute and software ecosystem lock-in creates sustained pricing power.",
+      "weight": 10.5,
+      "entryPrice": 980.0,
+      "currentPrice": 1126.4
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "basket": "Growth Compounders",
+      "thesis": "High-ROIC ad and cloud businesses with optionality from AI-driven productivity and enterprise tooling adoption.",
+      "weight": 8.5,
+      "entryPrice": 162.1,
+      "currentPrice": 176.2
+    },
+    {
+      "ticker": "BRK.B",
+      "company": "Berkshire Hathaway",
+      "basket": "Quality Value",
+      "thesis": "Diversified cash-generative assets and disciplined capital allocation provide resilient downside profile.",
+      "weight": 9.0,
+      "entryPrice": 401.7,
+      "currentPrice": 427.4
+    },
+    {
+      "ticker": "V",
+      "company": "Visa",
+      "basket": "Quality Value",
+      "thesis": "Global payments moat, strong operating leverage, and secular digital transaction growth.",
+      "weight": 7.0,
+      "entryPrice": 262.8,
+      "currentPrice": 279.0
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth",
+      "basket": "Quality Value",
+      "thesis": "Scaled managed-care economics and recurring membership cash flows offer defensive compounding characteristics.",
+      "weight": 6.5,
+      "entryPrice": 482.2,
+      "currentPrice": 497.6
+    },
+    {
+      "ticker": "XLF",
+      "company": "Financial Select Sector SPDR",
+      "basket": "Macro Plays",
+      "thesis": "Tactical overweight when real yields stabilize and credit stress indicators normalize.",
+      "weight": 8.0,
+      "entryPrice": 40.5,
+      "currentPrice": 43.1
+    },
+    {
+      "ticker": "GLD",
+      "company": "SPDR Gold Shares",
+      "basket": "Macro Plays",
+      "thesis": "Inflation-hedge and policy-uncertainty ballast during macro transition regimes.",
+      "weight": 6.0,
+      "entryPrice": 211.3,
+      "currentPrice": 218.5
+    },
+    {
+      "ticker": "TLT",
+      "company": "iShares 20+ Year Treasury Bond ETF",
+      "basket": "Macro Plays",
+      "thesis": "Duration exposure for growth-scare and policy-easing scenarios to offset equity beta risk.",
+      "weight": 5.5,
+      "entryPrice": 89.7,
+      "currentPrice": 92.1
+    }
+  ]
+}

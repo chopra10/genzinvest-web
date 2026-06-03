@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a08;
+  --card: #12120f;
+  --border: #24231c;
+  --text: #e9e5d6;
+  --muted: #a39b84;
+  --accent: #c9a84c;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.font-heading {
+  font-family: var(--font-playfair), "Times New Roman", serif;
+}
+
+.font-mono-num {
+  font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-variant-numeric: tabular-nums;
+}
